@@ -1,0 +1,13 @@
+name = "mail-to-file"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+# Configuração do R2 Bucket
+[[r2_buckets]]
+binding = "EMAIL_BUCKET"
+bucket_name = "emails"
+preview_bucket_name = "emails-preview"
+
+# Configuração de rotas de email
+# Você precisará configurar suas rotas de email no dashboard da Cloudflare
+# ou usar o comando: wrangler email route create <email-pattern> <worker-name>
